@@ -155,4 +155,4 @@ All routes start with `/api`. Errors are JSON `{ "message": "...", "details": ..
 
 
 
-© 2026 CyberMitra. All Rights Reserved. Created by GentEch.
+© 2026 HireHub-Job & Internship Portal. All Rights Reserved. Created by Rohit.
