@@ -151,4 +151,8 @@ All routes start with `/api`. Errors are JSON `{ "message": "...", "details": ..
 | `/notifications` | `GET /`, `PATCH /read-all`, `PATCH /:id/read`, `DELETE /:id`                                                                                                                                                         |
 | `/employer`      | `GET /stats`                                                                                                                                                                                                         |
 | `/admin`         | `GET /stats`, `GET /users`, `PATCH /users/:id/status`, `DELETE /users/:id`, `GET /companies`, `PATCH /companies/:id/verification`, `GET /reported-jobs`, `PATCH /jobs/:id/remove`, `PATCH /jobs/:id/dismiss-reports` |
+
+
+
+
 © 2026 CyberMitra. All Rights Reserved. Created by GentEch.
